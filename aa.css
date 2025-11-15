@@ -1,0 +1,13 @@
+body{background-color: beige;
+    color:red}
+    h1{background-color: black;
+    color:white}
+    h1{text-align: center;
+     text-decoration:underline;}
+    p{text-transform: uppercase;}
+
+    <div style="margin-top: 50px; margin-left: 150px;">
+           <figure><figcaption class="blockquote-footer">
+            <cite title="Source Title">terms of use  </cite>
+  </figcaption></figure>
+           </div>

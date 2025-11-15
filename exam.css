@@ -1,0 +1,23 @@
+.class{display: flex; flex-direction: row; margin-left: 100px;margin-top: 20px;}
+.flex{ margin-top: 20px;position: relative; display: flex;flex-direction:row; position: ;}
+
+.box{height: 550px; width: 1480px;margin-top: 20px; margin-left: 50px;display: flex;
+    flex-direction: column; background-color: beige;}
+
+.box2{height: 430px;width: 1480px;
+       background-image: url("https://img.freepik.com/free-photo/business-finance-employment-female-successful-entrepreneurs-concept-enthusiastic-businesswoman-i_1258-95137.jpg?semt=ais_hybrid&w=740&q=80" );
+         background-repeat: no-repeat; background-color: bisque; background-size: cover;}   
+         
+.para{margin-left: 150px;margin-top: 120px;}
+
+.button{height: 10px;width: 300px;}
+
+.small{display: flex;flex-direction: row;margin-left: 400px;margin-top: 30px;}
+
+.ABC{display: flex;flex-direction: row;}
+
+https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZzhZ0FP-IZZD__OFE7Ikzsichl9Hkgra6eQ&s
+
+https://img.freepik.com/free-photo/portrait-young-office-woman-entrepreneur-answer-clients-laptop-working-with-computer-with-happ_1258-120083.jpg?semt=ais_hybrid&w=740&q=80" 
+
+https://img.freepik.com/free-photo/business-finance-employment-female-successful-entrepreneurs-concept-enthusiastic-businesswoman-i_1258-95137.jpg?semt=ais_hybrid&w=740&q=80

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html >
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Position Example</title>
+<style>
+.container {
+  width: 400px;
+  height: 3000px;
+  border: 2px solid black;
+  position: relative;
+}
+
+.static-box {
+  position: static;
+  background: rgb(0, 191, 255);
+  padding: 100px;
+}
+
+.relative-box {
+  position: relative;
+  top: 20px;
+  left: 200px;
+  background: lightgreen;
+  padding: 100px;
+}
+
+.absolute-box {
+  position: absolute;
+  bottom: 100px;
+  left: 10px;
+  background: orange;
+  padding: 100px;
+}
+
+.fixed-box {
+  position: fixed;
+  top: 10px;
+  right: 100px;
+  background: rgb(231, 4, 42);
+  padding: 5px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="static-box">Static</div>
+  <div class="relative-box">Relative</div>
+  <div class="absolute-box">Absolute</div>
+</div>
+
+<div class="fixed-box">Fixed</div>
+
+</body>
+</html>

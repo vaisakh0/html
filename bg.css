@@ -1,0 +1,39 @@
+.background{background-image: url("https://media.istockphoto.com/id/2202196797/photo/loving-couple-organizing-their-home-finances.jpg?s=2048x2048&w=is&k=20&c=PVWsO1AFvViUvWr_P5KKlFaZrgH5GN_G02Y7Zns64-E=") !important;
+background-repeat: no-repeat ;}
+
+.button{margin-left: 750px ; background-color: green;margin-top: -20px;}
+.aqq{height: 700px;width:1600px;background-color: rgb(6, 150, 252);margin-top: 50px;}
+.aaa{height: 100px;width: 200px;background-color: green;}
+/*body{background-image: url("https://plus.unsplash.com/premium_photo-1680103200497-3e5107407bde?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1332");}*/
+
+.parallelax{background-image: url("https://plus.unsplash.com/premium_photo-1680103200497-3e5107407bde?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1332") !important;
+min-height: 800px;background-attachment: fixed;background-position: center ;
+background-repeat: no-repeat;background-size: cover;width: 100vw;margin-top: 50px; }
+.php{height: 500px;width: 100vw;background-color: transparent;border: solid black 2px;
+margin-top: 50px;display: flex;flex-direction: row;}
+
+.blue{height: 1000px;width: 100vw;background-color: rgb(4, 160, 250);}
+
+.boxed{ text-align: center;margin-left: 200px;margin-top: 30px; color: aliceblue;}
+
+.img{justify-content: center;width: 200px; height: 200px; margin-left: 400px;margin-top: 200px;margin-right: 200px;}
+
+.ooo{display: flex;flex-direction: row;justify-items: center; padding-top: 100px;}
+
+.bbb{display: flex;flex-direction: column;margin-left: 150px;}
+
+.top{height: 200px;width: 700px; border: solid white 5px; margin: 200px 50px 50px 100px;
+      text-align: justify ;transition: background-color 0.3 ease;}
+
+      .top:hover{background-color:#5b5959;}
+     
+.cop{height: 200px;width: 370px; border: solid white 5px;margin: 100px 50px 50px 50px;}      
+
+.ccc{height: 200px;width: 350px; border: solid white 5px;margin: 100px 50px 50px 30px;}   
+
+.ddd{margin-top: 50px;margin-left: 30px; color: white;}
+
+.eee{margin-top: 50px;margin-left: 150px;display: flex; flex-direction: row;}
+
+.bug{margin-left: 100px;color:blue}
+
